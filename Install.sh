@@ -10,3 +10,5 @@ mkdir obsidicord
 cd obsidicord
 
 pwd
+
+git clone https://github.com/ogyun-ah64
