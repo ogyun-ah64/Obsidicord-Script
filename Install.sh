@@ -11,4 +11,4 @@ cd obsidicord
 
 pwd
 
-git clone https://github.com/ogyun-ah64
+git clone https://github.com/ogyun-ah64/Obsidicord-Assets
